@@ -1,7 +1,7 @@
 **Hello all.**  There is a new Fairfield County specific meshcore channel #fairfield-county.  
 This is the first channel that utilizes the Fairfield County specific region ct-ffc.  
 The messages sent in this channel will only travel within Fairfield County by repeaters that have the new region added.  
-Our goal is to have all repeaters to add this region setting.
+Our goal is to have all repeaters in fairfield county to add this region setting.
 
 **What is the purpose of doing this?**  
 Because we don't want our packets traveling too far, as the purpose of this channel is for local communication.
