@@ -4,13 +4,13 @@ The messages sent in this channel will only travel within Fairfield County by re
 Our goal is to have all repeaters to add this region setting.
 
 **What is the purpose of doing this?**  
-Because we don't want our packets to travel too far while we want to only talk locally.
+Because we don't want our packets traveling too far, as the purpose of this channel is for local communication.
 
 **Why don't use private channel?**  
 The purpose of Private channel is to encrypt the message, not limit how far the message can travel. People with no key will not be able to decrypt the message, but the message still be a burden to faraway repeaters, wasting resources, air time, battery power, etc. 
 
 **Are we benefit anything doing this?**  
-This is not gain us (people in fairfield county) anything. Our repeaters still forward all the messages. our air traffic is still busy, this is not reducing any airtime in our region. However, doing this unload the burden of others. Repeaters outside of fairfield county will not have to forward our messages. It's kinda like waring mask during COVID, it doesn't benefit the person waring the mask, but benefit the others.
+This is not gaining us (people in fairfield county) anything. Our repeaters still forward all the messages. our air traffic is still busy, this is not reducing any airtime in our region. However, doing this lower the burden of others. Repeaters outside of fairfield county will not have to forward our messages. It's kinda like waring a mask during COVID, it doesn't benefit the person waring the mask, but benefit the others.
 
 **If you want to join the fun, please continue.**
 
