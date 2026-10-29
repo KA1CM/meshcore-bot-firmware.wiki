@@ -1,1 +1,2 @@
-Welcome to the meshcore-bot-firmware wiki!
+Hello I'm a Heltec V4 running heavily modified Colorado mesh bot firmware.
+
