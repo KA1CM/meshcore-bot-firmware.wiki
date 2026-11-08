@@ -1,1 +1,64 @@
-test
+# ct-ffc repeaters
+
+Observed forwarding ct-ffc repeaters · Last 30 days · 56 observed
+
+| Hash | Full name |
+| --- | --- |
+| b31f | 1300 Post&#45;FN31id |
+| 02e4 | AlfaMESH Mobile |
+| d08b | AlfaMESH V3 |
+| 0748 | AlfaMESH V4 no4 |
+| d7f8 | Baron South &#45; FN31hd |
+| 45dd | Bedford School &#45; FN31id |
+| 74c5 | Bradley Park &#45; FN31ge |
+| d175 | Brookside &#45; FN31gc |
+| b2d9 | Canoe Hill &#45; FN31gd |
+| 7c4f | Chestnut Hill &#45; FN31jf |
+| da82 | Cromwell RAK4631 |
+| 3ef4 | Detres 2 Repeater |
+| 8375 | Detres Bridgeport CT |
+| 182d | Duck Farm FN31ie |
+| 8d65 | Ernest Park &#45; FN31ie |
+| 5662 | Farseer Inc |
+| 560f | floji X1 |
+| a122 | GBARC Park Ave FN31je |
+| 366e | GBARC SVMC Yagi 242 |
+| 0ddf | Jacksons Lighthouse |
+| 4f5e | JMO&#45;RPTR&#45;DAR |
+| ce06 | JMO&#45;RPTR&#45;ENW |
+| 1e26 | KC1WSZ Repeater |
+| 35c7 | KD2SGR&#45;R1 |
+| ac9b | Lakeside &#45; FN31fd |
+| 9581 | North Stamford &#45; FN31fd |
+| 42b5 | Norwalk Merritt 7 Sta |
+| 8db9 | PCN Mobile Repeater |
+| cbdf | Ponus Ave  &#45; FN31gd |
+| 42ee | Powells Hill &#45; FN31hf |
+| c335 | SARA W1EE&#45;FN31fb |
+| 66df | SMF Repeater |
+| 185c | Southport &#45; FN31id |
+| bc46 | Sparkgap Relay |
+| e544 | Star Gazer 1 |
+| ce65 | Stratford Ct&#46; |
+| 22f4 | Stratford Ct&#46; Yagi 015 |
+| 0883. | SUPER&#95;SQUIRREL 🐿️ |
+| 858b | TC&#45;GBARC RAK4631 |
+| 71ad | The Academy |
+| 1ef7 | The Manor |
+| 38c6 | Trumbull Main St&#46; |
+| 2da6 | Trumbull Mall |
+| cf6b | W1QHFN31gk |
+| bb6a | W1ZAC BH PAMC Repeater |
+| 4387 | Westeros &#45; Mobile |
+| 3646 | Westeros &#45; The Wall |
+| e473 | Westeros&#45;Blackwater Bay |
+| 90bb | Westeros&#45;Harrenhal |
+| 85a8 | Westeros&#45;HighGarden |
+| 5bf2 | Westeros&#45;Kings&#45;Landing |
+| 1b71 | Westeros&#45;Storms&#45;End |
+| 74e1 | Westeros&#45;Sunspear |
+| 190c | Westeros&#45;Winterfell |
+| 39d2 | Wine01&#45;R |
+| a103. | Ambiguous |
+
+Two-byte prefixes are observations, not proof of unique identities. A dot marks unknown/ambiguous hashes or the special 0883 mapping.
