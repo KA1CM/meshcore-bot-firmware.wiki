@@ -1,6 +1,6 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 56 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 58 observed
 
 | Hash | Full name |
 | --- | --- |
@@ -14,6 +14,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 56 observed
 | d175 | Brookside &#45; FN31gc |
 | b2d9 | Canoe Hill &#45; FN31gd |
 | 7c4f | Chestnut Hill &#45; FN31jf |
+| 20d8 | Core Values |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
@@ -29,6 +30,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 56 observed
 | 1e26 | KC1WSZ Repeater |
 | 35c7 | KD2SGR&#45;R1 |
 | ac9b | Lakeside &#45; FN31fd |
+| 847f | North Cranbury |
 | 9581 | North Stamford &#45; FN31fd |
 | 42b5 | Norwalk Merritt 7 Sta |
 | 8db9 | PCN Mobile Repeater |
