@@ -1,6 +1,6 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 58 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 59 observed
 
 | Hash | Full name |
 | --- | --- |
@@ -39,6 +39,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 58 observed
 | c335 | SARA W1EE&#45;FN31fb |
 | 66df | SMF Repeater |
 | 185c | Southport &#45; FN31id |
+| d6fa | Southport MQTT Observer |
 | bc46 | Sparkgap Relay |
 | e544 | Star Gazer 1 |
 | ce65 | Stratford Ct&#46; |
