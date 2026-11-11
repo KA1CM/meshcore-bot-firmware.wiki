@@ -1,10 +1,11 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 60 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 63 observed
 
 | Hash | Full name |
 | --- | --- |
 | b31f | 1300 Post&#45;FN31id |
+| a103 | 1300 Post&#45;FN31id Observ |
 | 02e4 | AlfaMESH Mobile |
 | d08b | AlfaMESH V3 |
 | 0748 | AlfaMESH V4 no4 |
@@ -15,6 +16,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 60 observed
 | d175 | Brookside &#45; FN31gc |
 | b2d9 | Canoe Hill &#45; FN31gd |
 | 7c4f | Chestnut Hill &#45; FN31jf |
+| 8c3d | CJK RPT |
 | 20d8 | Core Values |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
@@ -51,11 +53,13 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 60 observed
 | 1ef7 | The Manor |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
+| 3a28 | W1JMA RPT Fire Hill |
 | cf6b | W1QHFN31gk |
 | bb6a | W1ZAC BH PAMC Repeater |
 | 4387 | Westeros &#45; Mobile |
 | 3646 | Westeros &#45; The Wall |
 | e473 | Westeros&#45;Blackwater Bay |
+| c049 | Westeros&#45;Castle&#45;Black |
 | 90bb | Westeros&#45;Harrenhal |
 | 85a8 | Westeros&#45;HighGarden |
 | 5bf2 | Westeros&#45;Kings&#45;Landing |
@@ -63,6 +67,5 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 60 observed
 | 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
-| a103. | Ambiguous |
 
 Two-byte prefixes are observations, not proof of unique identities. A dot marks unknown/ambiguous hashes or the special 0883 mapping.
