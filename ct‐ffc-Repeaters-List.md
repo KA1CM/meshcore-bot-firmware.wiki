@@ -1,6 +1,6 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 64 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
 
 | Hash | Full name |
 | --- | --- |
@@ -17,6 +17,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 64 observed
 | 7c4f | Chestnut Hill &#45; FN31jf |
 | 8c3d | CJK RPT |
 | 20d8 | Core Values |
+| f924 | Corebell 3 dB |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
