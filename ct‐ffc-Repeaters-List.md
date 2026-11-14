@@ -1,10 +1,11 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 66 observed
 
 | Hash | Full name |
 | --- | --- |
 | b31f | 1300 Post&#45;FN31id |
+| a103 | 1300 Post&#45;FN31id Observ |
 | 02e4 | AlfaMESH Mobile |
 | d08b | AlfaMESH V3 |
 | 0748 | AlfaMESH V4 no4 |
@@ -40,6 +41,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
 | 8db9 | PCN Mobile Repeater |
 | cbdf | Ponus Ave  &#45; FN31gd |
 | 42ee | Powells Hill &#45; FN31hf |
+| 37fd | RI OEM RPT |
 | c335 | SARA W1EE&#45;FN31fb |
 | d50e | SenseCap&#95;Solar Repeater |
 | 66df | SMF Repeater |
@@ -68,6 +70,5 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
 | 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
-| a103. | Ambiguous |
 
 Two-byte prefixes are observations, not proof of unique identities. A dot marks unknown/ambiguous hashes or the special 0883 mapping.
