@@ -24,6 +24,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
 | 182d | Duck Farm FN31ie |
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
+| 3a28 | Fire Hill Rpt 1 |
 | 560f | floji X1 |
 | a122 | GBARC Park Ave FN31je |
 | 366e | GBARC SVMC Yagi 242 |
@@ -54,7 +55,6 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 65 observed
 | 1ef7 | The Manor |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
-| 3a28 | W1JMA RPT Fire Hill |
 | cf6b | W1QHFN31gk |
 | bb6a | W1ZAC BH PAMC Repeater |
 | 4387 | Westeros &#45; Mobile |
