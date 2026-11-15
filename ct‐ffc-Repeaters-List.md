@@ -4,7 +4,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 68 observed
 
 According to analyzer.ctmesh.org. There are 117 active repeaters in Fairfield county.
 
-Sources: [CoreScope](https://analyzer.ctmesh.org/#/home), [Fairfield County map](https://commons.wikimedia.org/wiki/File:Fairfield_County_Connecticut_incorporated_and_unincorporated_areas.svg).
+Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/tigerWMS_Census2020/MapServer/82), [Fairfield County map](https://commons.wikimedia.org/wiki/File:Fairfield_County_Connecticut_incorporated_and_unincorporated_areas.svg).
 
 | Hash | Full name |
 | --- | --- |
