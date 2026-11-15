@@ -2,6 +2,16 @@
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 68 observed
 
+## Fairfield County coverage
+
+**60 / 117 active repeaters observed forwarding ct-ffc · 51.3%**
+
+Active means CoreScope observed relay activity within its configured 24-hour window. ct-ffc observations cover the bot's last 30 days. The denominator uses repeater coordinates inside traditional Fairfield County (U.S. Census 2020 boundary, FIPS 09001).
+
+120 county repeater records in the directory; 2 active records have ambiguous ct-ffc matches; 55 active records have no confirmed ct-ffc match. Ambiguous matches remain in the denominator but are excluded from the numerator. Two-byte prefixes must be unique among CoreScope repeater records; companion collisions do not count as ambiguous. Special mappings are excluded. 102 repeater records in the directory lack usable coordinates and cannot be geographically classified. Not observed does not mean forwarding is disabled.
+
+Sources: [CoreScope](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/tigerWMS_Census2020/MapServer/82). Recalculated for each new bot-initiated wiki update.
+
 | Hash | Full name |
 | --- | --- |
 | b31f | 1300 Post&#45;FN31id |
