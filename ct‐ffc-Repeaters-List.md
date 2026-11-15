@@ -1,6 +1,6 @@
 # ct-ffc repeaters
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 66 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 68 observed
 
 | Hash | Full name |
 | --- | --- |
@@ -26,6 +26,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 66 observed
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
 | 3a28 | Fire Hill Rpt 1 |
+| 44b1 | Fire Hill Rpt FN31GH |
 | 560f | floji X1 |
 | a122 | GBARC Park Ave FN31je |
 | 366e | GBARC SVMC Yagi 242 |
@@ -35,6 +36,7 @@ Observed forwarding ct-ffc repeaters · Last 30 days · 66 observed
 | 1e26 | KC1WSZ Repeater |
 | 35c7 | KD2SGR&#45;R1 |
 | ac9b | Lakeside &#45; FN31fd |
+| c82b | Millennium Falcon |
 | 847f | North Cranbury |
 | 9581 | North Stamford &#45; FN31fd |
 | 42b5 | Norwalk Merritt 7 Sta |
