@@ -1,5 +1,3 @@
-## MeshCore repeaters in Fairfield County
-
 According to analyzer.ctmesh.org, there are 117 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
@@ -9,7 +7,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 ✅ **Bold rows** match a two-byte hash observed by Fairfield Bot forwarding ct-ffc in the last 30 days. Hash prefixes can collide; a match does not confirm the individual node.
 
 | Hash | Full name | ct-ffc observed | Node |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | **b31f** | **1300 Post&#45;FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b31fb3af9f985b962fc93f714c9ba157ff780dfc18f864c7e8e5c7e1e090bd3e) |
 | **a103** | **1300 Post&#45;FN31id Observ** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1037ed632fda2ef046529da39357e8f1ec781e458b09a2dd99d87a99cfefdbc) |
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
