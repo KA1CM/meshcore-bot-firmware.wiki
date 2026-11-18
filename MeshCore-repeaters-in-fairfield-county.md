@@ -31,7 +31,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **8c3d** | **CJK RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c3dac119f7b0d36eaf1f29607d5edf0c568a67e8351c2403553aae96cb16fc7) |
 | **20d8** | **Core Values** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/20d8869614ef47b058e88351d098633f1691d1c8e2169afaba6507375982bf86) |
 | **f924** | **Corebell 3 dB** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f9241e653be484afdbd086773ffe6d6ff79fe320fcc8c9902d84d18326cfa837) |
-| 39aa | Corebell RP |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
 | eca6 | Darien FD &#45; Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/eca66f73187a023f698623815eec901c83e907635df1b05122821f592fc98dd1) |
@@ -100,6 +99,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
 | 40fe | Sunny |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/40fe2e1a3a74574371f9ef82341fe197ec666cba1ac0314fe46784eb8407c133) |
+| **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
 | de95 | TC &#45; RAK4631 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/de95b20a50e8e5cd0cac5190306d3dfde6d1c32366e4345f57964684dd066df7) |
 | **858b** | **TC&#45;GBARC RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |

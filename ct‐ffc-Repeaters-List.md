@@ -1,6 +1,6 @@
-## Fairfield County coverage 69/120 = 57.50%
+## Fairfield County coverage 70/120 = 58.33%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 69 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 70 observed
 
 According to analyzer.ctmesh.org. There are 120 active repeaters in Fairfield county.
 
@@ -61,6 +61,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ce65 | Stratford Ct&#46; |
 | 22f4 | Stratford Ct&#46; Yagi 015 |
 | 0883. | SUPER&#95;SQUIRREL 🐿️ |
+| 39aa | Taunton Hill &#45; FN31hj |
 | 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
