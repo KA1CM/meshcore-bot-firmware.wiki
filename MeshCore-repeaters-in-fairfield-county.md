@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 124 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -19,6 +19,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | adef | AlsoNotTheFeds |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/adef344b4f71479df6e7f9c7bcc1eb356705d7eab01b463db6d5a1bbeeac9edf) |
 | **4d07** | **Barlow Mtn &#45; FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d0712c5c89aff3194ff15658a264432f575709688778cdcc934ae4fe1c31c80) |
 | **d7f8** | **Baron South &#45; FN31hd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d7f8ae67e65d3fdc6030d943024649f36b39c22be2a4ec1a0c6b65bf5d48be5c) |
+| **3a28** | **Barrack Hill North RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2885a155202b50172af1a4a9ee7645b0672c1b1f314b4c10b6ac7de03bc753) |
 | **45dd** | **Bedford School &#45; FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/45dd59e42b9bc139ef41b72156f3f014a7770abc514d70227e3da040f0195cb8) |
 | e286 | Big Shell |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e28628ad312751997ed770a86895beb4eedae3c0aee8bd820c91d1639ee512bb) |
 | 78c3 | BIRDSEYE ROUTER |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/78c3725bb2eb7c21871ecf2abc091a148322d9086fde7b823fb45ad3a276493f) |
@@ -41,16 +42,15 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **8d65** | **Ernest Park &#45; FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8d65dec99db1e496ced27dabf97415a7c68cef9892274d6a4655ab6f663732c5) |
 | **5662** | **Farseer Inc** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/566256565c06faceb92123efec464b0717cab2af1aa4d8de9e438c9439b8ef09) |
 | 4391 | FCS Repeater 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4391c082ed382c8a2a3d3a9439db23ef7207c43f44c01fe1b52e147fcb15747c) |
-| **3a28** | **Fire Hill Rpt 1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2885a155202b50172af1a4a9ee7645b0672c1b1f314b4c10b6ac7de03bc753) |
-| **44b1** | **Fire Hill Rpt FN31GH** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/44b136c1fbde0add6436e91b33bffbabed6edbb031b095901b616d581bf576ac) |
+| **44b1** | **Fire Hill Rpt FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/44b136c1fbde0add6436e91b33bffbabed6edbb031b095901b616d581bf576ac) |
 | 0d29 | FlexSolar 915 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0d2987574cae19ccc7942bb8ba82b12e3ce796914d18a236f45dfefc26c8380a) |
 | ee53 | FlexSolar SMA |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ee53a2673adc197ada5d23ede5a9a1ae0b000655babd0a52d3007500a5504aad) |
+| **560f** | **floji X1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/560fcc9c11b485370492921ea36a861a43eb086d742c3556bbc17ec98a7999db) |
 | **a122** | **GBARC Park Ave FN31je** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1221a3441fe96bb2ba086c643c1749494d2b2857fd9f1389d1609596337773e) |
 | **366e** | **GBARC SVMC Yagi 242** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/366ea12ec46cbe352796af4f8ce91769188e87bd92b7010208068a7e58abd9e6) |
 | 8e59 | GNARC NWK Hosp &#45;FN31gc |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8e59e58b8aa10d44d42d3da7a9bde061662d9195cca7f14c1471bbc83abfae10) |
 | de0d | HC1HPC&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/de0d1703e6b3eb52195cf47d5f1af4ce369172e1a8290937d1ee1603016ddf6b) |
 | a3e8 | Heltec V3 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3e881c8c37344cf9028c77ecd0b9b3c48b5c94e8be6cc17c445db70844cea2f) |
-| **a103** | **Hot local packets** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1033fddc4172631e3d93c68abd50d8f20964d596b17afd354dbd7017bdce456) |
 | **0ddf** | **Jacksons Lighthouse** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0ddf57961a0f4302965a05ada8754ee2fab54ac7f36cd377bb5a006083f81333) |
 | 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
 | c5a9 | JLMC Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c5a9e0fae2b66255156349ba85b200244f7c562e09b4052156f926d6f824eb81) |
@@ -91,7 +91,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **37fd** | **RI OEM RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/37fdb2342246fa66b6413f6bc573129f4de7c6f114eef3e932e4608a88686291) |
 | 0a54 | Rt15v4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0a54192057ea980f442e5c79ee4bafeb2a4c938365eb10c68c329d0e0ad5b768) |
 | **c335** | **SARA W1EE&#45;FN31fb** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c33551bd8b55be3244657749d746e285ca4ad4dd8ba2fe23e0946e428cb1478f) |
-| **d50e** | **SenseCap&#95;Solar Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d50e1e91cf0b28353168662c628e7b9b1e94e602d8134218e3c98a9622167c52) |
 | fb06 | Signal 0 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/fb06ed0c875e5598678bc2ccdba922b69b2d4e0d99ef8d2b54eb0370a2f07019) |
 | **66df** | **SMF Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/66dfaf07f4683f589a7c119d5898ea6037e2fb38e97f238cb60957e87f159c07) |
 | 47ed | Sonzo&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/47ed994c4302d2d329e76864e2dbfb9e3203998f4d82ea8f1406607e61a5449c) |

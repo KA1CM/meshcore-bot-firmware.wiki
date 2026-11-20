@@ -1,8 +1,8 @@
-## Fairfield County coverage 70/124 = 56.45%
+## Fairfield County coverage 70/123 = 56.91%
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 70 observed
 
-According to analyzer.ctmesh.org. There are 124 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 123 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -17,6 +17,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 0748 | AlfaMESH V4 no4 |
 | 4d07 | Barlow Mtn &#45; FN31gh |
 | d7f8 | Baron South &#45; FN31hd |
+| 3a28 | Barrack Hill North RPT |
 | 45dd | Bedford School &#45; FN31id |
 | 74c5 | Bradley Park &#45; FN31ge |
 | d175 | Brookside &#45; FN31gc |
@@ -32,8 +33,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | d553 | Empire003LIGHTHOUSE Wes |
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
-| 3a28 | Fire Hill Rpt 1 |
-| 44b1 | Fire Hill Rpt FN31GH |
+| 44b1 | Fire Hill Rpt FN31gh |
 | 560f | floji X1 |
 | a122 | GBARC Park Ave FN31je |
 | 366e | GBARC SVMC Yagi 242 |
