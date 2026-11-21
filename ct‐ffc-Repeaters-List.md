@@ -1,8 +1,8 @@
-## Fairfield County coverage 70/123 = 56.91%
+## Fairfield County coverage 70/120 = 58.33%
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 70 observed
 
-According to analyzer.ctmesh.org. There are 123 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 120 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
