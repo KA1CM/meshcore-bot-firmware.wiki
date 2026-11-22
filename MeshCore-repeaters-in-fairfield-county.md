@@ -10,6 +10,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | --- | --- | :---: | --- |
 | **b31f** | **1300 Post&#45;FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b31fb3af9f985b962fc93f714c9ba157ff780dfc18f864c7e8e5c7e1e090bd3e) |
 | **a103** | **1300 Post&#45;FN31id Observ** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1037ed632fda2ef046529da39357e8f1ec781e458b09a2dd99d87a99cfefdbc) |
+| e4a5 | 18 kilowatt 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e4a59721e06bc1981e029661b4321a528993a95bbe89e520841d6e0a71d97469) |
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
 | **d08b** | **AlfaMESH V3** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d08bc5c7a395fd349c4b9b322bdbb8d4858644c5ea8f3a6bb429f83b23fc9a95) |
 | 4c0c | AlfaMESH V4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
@@ -94,7 +95,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **66df** | **SMF Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/66dfaf07f4683f589a7c119d5898ea6037e2fb38e97f238cb60957e87f159c07) |
 | 47ed | Sonzo&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/47ed994c4302d2d329e76864e2dbfb9e3203998f4d82ea8f1406607e61a5449c) |
 | **185c** | **Southport &#45; FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/185c1c31dba01bd2df099aa10774acd3b88538bd616054d051130fcad07e3ad1) |
-| **d6fa** | **Southport MQTT Observer** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d6faa915a890dcb5a443c43ccb86bb09388e772184e848fabfc844319f97980d) |
 | **bc46** | **Sparkgap Relay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bc46daa1700a1769cb7e5e5236e026383a0fe6e1ed74eda4c6831eb8c82a3e7b) |
 | **e544** | **Star Gazer 1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e54466f704b715fd85d96e39ce9fd60f69f649710deead729d334904e9aadec8) |
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |

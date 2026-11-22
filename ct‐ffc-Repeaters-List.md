@@ -1,6 +1,6 @@
-## Fairfield County coverage 70/120 = 58.33%
+## Fairfield County coverage 71/120 = 59.17%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 70 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 71 observed
 
 According to analyzer.ctmesh.org. There are 120 active repeaters in Fairfield county.
 
@@ -80,3 +80,4 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
+| 5e6c. | Unknown |
