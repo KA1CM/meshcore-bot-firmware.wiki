@@ -1,8 +1,8 @@
-## Fairfield County coverage 71/120 = 59.17%
+## Fairfield County coverage 72/121 = 59.50%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 71 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 72 observed
 
-According to analyzer.ctmesh.org. There are 120 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 121 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -43,6 +43,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 1e26 | KC1WSZ Repeater |
 | 35c7 | KD2SGR&#45;R1 |
 | ac9b | Lakeside &#45; FN31fd |
+| 6781 | Ldetres East |
 | c82b | Millennium Falcon |
 | 847f | North Cranbury |
 | 9581 | North Stamford &#45; FN31fd |
@@ -65,6 +66,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
+| 5e6c | TOaks |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
 | cf6b | W1QHFN31gk |
@@ -80,4 +82,3 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
-| 5e6c. | Unknown |
