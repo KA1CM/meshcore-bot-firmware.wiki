@@ -63,7 +63,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 351f | KC1ZOG&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/351fd0f9db62a0eeb57d30abceec1c9b2dddf1261ca38bd8fd3d38c77f738d06) |
 | **35c7** | **KD2SGR&#45;R1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/35c71ed2c1c65c4ef15c3e35067e3d67cc33ef9590e55a4af099f872a8b3d4a1) |
 | **ac9b** | **Lakeside &#45; FN31fd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ac9b815d4ad1fb95a0520ad2adf1b1b0803116f03d930eb019dc5f7e04adc9c7) |
-| 23ad | Ldetres East |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/23add9df422abdcd157d31fbd11d00f9b4a791100eeac2db7acb8a1307d960cc) |
 | **6781** | **Ldetres East** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/67812966c5699db700155e5fa16d02c316e4aa2f4ded33c624b3006eea028d73) |
 | 646e | McRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/646e3fb272999d312a5eecb499cd59c066915283bb96f074bb04230c6447552e) |
 | 785f | MDB&#45;Solar&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/785f1140e886b8940d2b6843d31c375a390cf2f2274229c68c74a08d737237f3) |
@@ -116,6 +115,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2aa2 | W1ORS &#45; FN31kf &#45;2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
 | **cf6b** | **W1QHFN31gk** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
 | **bb6a** | **W1ZAC BH PAMC Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bb6abd1a95d2b90a2d745c138e82450587b971f78a43037624c7cedecaf32f06) |
+| 33c1 | W1ZAC QTH Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/33c134289b2e74e131dcee1ab3b71d3f7bfe2c119de88e8117d647c72ad4537f) |
 | **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
