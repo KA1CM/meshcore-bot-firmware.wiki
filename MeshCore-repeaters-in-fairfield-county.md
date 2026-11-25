@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 122 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -88,12 +88,12 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 171e | RF NF RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/171e503d5f1a2ed3e844ac919369da594f7dc8cb1a6a14afb23171a4c14f37a7) |
 | **37fd** | **RI OEM RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/37fdb2342246fa66b6413f6bc573129f4de7c6f114eef3e932e4608a88686291) |
 | 0a54 | Rt15v4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0a54192057ea980f442e5c79ee4bafeb2a4c938365eb10c68c329d0e0ad5b768) |
+| 9f95 | Sandy Hook |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9f95edcc3c0bf37f8fa96610d1d322558d70c2039c9a0019528c987c3e82f1cc) |
 | **c335** | **SARA W1EE&#45;FN31fb** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c33551bd8b55be3244657749d746e285ca4ad4dd8ba2fe23e0946e428cb1478f) |
 | fb06 | Signal 0 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/fb06ed0c875e5598678bc2ccdba922b69b2d4e0d99ef8d2b54eb0370a2f07019) |
 | **66df** | **SMF Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/66dfaf07f4683f589a7c119d5898ea6037e2fb38e97f238cb60957e87f159c07) |
 | 47ed | Sonzo&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/47ed994c4302d2d329e76864e2dbfb9e3203998f4d82ea8f1406607e61a5449c) |
 | **185c** | **Southport &#45; FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/185c1c31dba01bd2df099aa10774acd3b88538bd616054d051130fcad07e3ad1) |
-| **d50e** | **Southport 🌳peater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d50e1e91cf0b28353168662c628e7b9b1e94e602d8134218e3c98a9622167c52) |
 | **bc46** | **Sparkgap Relay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bc46daa1700a1769cb7e5e5236e026383a0fe6e1ed74eda4c6831eb8c82a3e7b) |
 | **e544** | **Star Gazer 1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e54466f704b715fd85d96e39ce9fd60f69f649710deead729d334904e9aadec8) |
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |
@@ -106,6 +106,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **71ad** | **The Academy** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71ad01230bc4a508f169590c6f7a9f95f78bb11123c20da7d558127ac287fb05) |
 | **1ef7** | **The Manor** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1ef7b39acd52a922398dda36cec90e7ee561a9f6ff49377be1375b73688bd310) |
 | f0d0 | TheWatcherInTheWater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f0d08137419276826ca72e98253cc0ecab63605471ba0603268de7cd80b19d06) |
+| f321 | Threenode Green |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f3214aad66d63ce656665313692586a9f2b299f7187558eddb623f456297fb8c) |
 | **5e6c** | **TOaks** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5e6c23f6838d890c1729d8000a66e34ac2638d8e0e50cdac68b5b0d9ae625f0f) |
 | 5033 | Tomahawk &#45; FN31ik |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5033f46ebff593539b077bbf9e9ac4f9ff65d52574b853d0e924e741fc8d81a2) |
 | **38c6** | **Trumbull Main St&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/38c6f06ef2b2cecb34ad3f810c0bf9bf2aa2383d276487d2b18b03006645aa49) |
