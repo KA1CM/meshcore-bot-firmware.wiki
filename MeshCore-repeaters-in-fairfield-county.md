@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 125 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -47,9 +47,9 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ee53** | **FlexSolar SMA** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ee53a2673adc197ada5d23ede5a9a1ae0b000655babd0a52d3007500a5504aad) |
 | **a122** | **GBARC Park Ave FN31je** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1221a3441fe96bb2ba086c643c1749494d2b2857fd9f1389d1609596337773e) |
 | **366e** | **GBARC SVMC Yagi 242** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/366ea12ec46cbe352796af4f8ce91769188e87bd92b7010208068a7e58abd9e6) |
-| 8e59 | GNARC NWK Hosp &#45;FN31gc |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8e59e58b8aa10d44d42d3da7a9bde061662d9195cca7f14c1471bbc83abfae10) |
 | de0d | HC1HPC&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/de0d1703e6b3eb52195cf47d5f1af4ce369172e1a8290937d1ee1603016ddf6b) |
 | a3e8 | Heltec V3 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3e881c8c37344cf9028c77ecd0b9b3c48b5c94e8be6cc17c445db70844cea2f) |
+| de95 | High St RAK4631 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/de95b20a50e8e5cd0cac5190306d3dfde6d1c32366e4345f57964684dd066df7) |
 | **0ddf** | **Jacksons Lighthouse** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0ddf57961a0f4302965a05ada8754ee2fab54ac7f36cd377bb5a006083f81333) |
 | 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
 | c5a9 | JLMC Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c5a9e0fae2b66255156349ba85b200244f7c562e09b4052156f926d6f824eb81) |
@@ -57,6 +57,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ce06** | **JMO&#45;RPTR&#45;ENW** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
 | 5829 | K1SZO Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5829bd0c9847ff1951e795c11f8895932f8da2b1933fc97d9dcf240e108693a2) |
+| 4497 | K1WAS Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/449798e1b27205881f5adbfee4b0b2d46d97336d9b30c60101af51b9d715b22d) |
 | 9b31 | KC1 &#45; Atlavox Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9b3134552432da07f44ebe1b5e3b73c20777838b5665b0c7f8255000bc1410ae) |
 | 3ef1 | KC1UZCRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef19c15225600d402393ca03639f30a51d4236cb93652b9fb8f82c6d9fd9d3f) |
 | **1e26** | **KC1WSZ Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1e26a62d4dd0ba86895176451c4cdd110a184caf48fd51d9d8001153c468e7c6) |
@@ -100,15 +101,15 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
 | 40fe | Sunny |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/40fe2e1a3a74574371f9ef82341fe197ec666cba1ac0314fe46784eb8407c133) |
 | **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
+| 39b0 | TBLCntrObserver |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39b016321dc87389c7061526dad3e4ba60a3ab38a40fef1c63749129bac72ea2) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
-| de95 | TC &#45; RAK4631 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/de95b20a50e8e5cd0cac5190306d3dfde6d1c32366e4345f57964684dd066df7) |
 | **858b** | **TC&#45;GBARC RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
 | **71ad** | **The Academy** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71ad01230bc4a508f169590c6f7a9f95f78bb11123c20da7d558127ac287fb05) |
 | **1ef7** | **The Manor** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1ef7b39acd52a922398dda36cec90e7ee561a9f6ff49377be1375b73688bd310) |
 | f0d0 | TheWatcherInTheWater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f0d08137419276826ca72e98253cc0ecab63605471ba0603268de7cd80b19d06) |
 | f321 | Threenode Green |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f3214aad66d63ce656665313692586a9f2b299f7187558eddb623f456297fb8c) |
 | **5e6c** | **TOaks** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5e6c23f6838d890c1729d8000a66e34ac2638d8e0e50cdac68b5b0d9ae625f0f) |
-| 5033 | Tomahawk &#45; FN31ik |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5033f46ebff593539b077bbf9e9ac4f9ff65d52574b853d0e924e741fc8d81a2) |
+| **5033** | **Tomahawk &#45; FN31ik** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5033f46ebff593539b077bbf9e9ac4f9ff65d52574b853d0e924e741fc8d81a2) |
 | **38c6** | **Trumbull Main St&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/38c6f06ef2b2cecb34ad3f810c0bf9bf2aa2383d276487d2b18b03006645aa49) |
 | **2da6** | **Trumbull Mall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2da63c57d3f58874834b0a63f9867fec12ac066153b06a069e85aee0032e9528) |
 | 396b | Tunxis Hill |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/396b5ef4cff4f6ce3dd67e39018bc3c687f817cc6c4cc183a0e9f8b4fd174cb4) |
@@ -123,6 +124,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | **90bb** | **Westeros&#45;Harrenhal** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
 | **5bf2** | **Westeros&#45;Kings&#45;Landing** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
+| ce50 | Westeros&#45;Kings&#45;Lnd&#45;Rave |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce50abb62108ff0f6d1e5d7d6863efca986dcbdbb5a697b6914ae2747970d0fb) |
 | 1bee | Westeros&#45;Ranger 2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |
