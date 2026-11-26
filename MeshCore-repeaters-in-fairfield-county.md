@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 125 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 124 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -13,7 +13,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | e4a5 | 18 kilowatt 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e4a59721e06bc1981e029661b4321a528993a95bbe89e520841d6e0a71d97469) |
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
 | **d08b** | **AlfaMESH V3** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d08bc5c7a395fd349c4b9b322bdbb8d4858644c5ea8f3a6bb429f83b23fc9a95) |
-| 4c0c | AlfaMESH V4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
+| **4c0c** | **AlfaMESH V4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
 | 4e54 | AlfaMESH V4 no2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4e54b08b507cdd7b24681bde0c6e705719052f9e8a1228bd7768eb910b0ceeff) |
 | **0748** | **AlfaMESH V4 no4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0748a04d250ecff97fd010a0656b972fe79941c1878aa05107de0e9ea14ad96b) |
 | adef | AlsoNotTheFeds |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/adef344b4f71479df6e7f9c7bcc1eb356705d7eab01b463db6d5a1bbeeac9edf) |
@@ -107,7 +107,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **71ad** | **The Academy** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71ad01230bc4a508f169590c6f7a9f95f78bb11123c20da7d558127ac287fb05) |
 | **1ef7** | **The Manor** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1ef7b39acd52a922398dda36cec90e7ee561a9f6ff49377be1375b73688bd310) |
 | f0d0 | TheWatcherInTheWater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f0d08137419276826ca72e98253cc0ecab63605471ba0603268de7cd80b19d06) |
-| f321 | Threenode Green |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f3214aad66d63ce656665313692586a9f2b299f7187558eddb623f456297fb8c) |
+| **f321** | **Threenode Green** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f3214aad66d63ce656665313692586a9f2b299f7187558eddb623f456297fb8c) |
 | **5e6c** | **TOaks** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5e6c23f6838d890c1729d8000a66e34ac2638d8e0e50cdac68b5b0d9ae625f0f) |
 | **5033** | **Tomahawk &#45; FN31ik** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5033f46ebff593539b077bbf9e9ac4f9ff65d52574b853d0e924e741fc8d81a2) |
 | **38c6** | **Trumbull Main St&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/38c6f06ef2b2cecb34ad3f810c0bf9bf2aa2383d276487d2b18b03006645aa49) |
@@ -124,7 +124,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | **90bb** | **Westeros&#45;Harrenhal** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
 | **5bf2** | **Westeros&#45;Kings&#45;Landing** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
-| ce50 | Westeros&#45;Kings&#45;Lnd&#45;Rave |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce50abb62108ff0f6d1e5d7d6863efca986dcbdbb5a697b6914ae2747970d0fb) |
 | 1bee | Westeros&#45;Ranger 2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |

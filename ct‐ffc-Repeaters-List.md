@@ -1,8 +1,8 @@
-## Fairfield County coverage 77/125 = 61.60%
+## Fairfield County coverage 79/124 = 63.71%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 77 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 79 observed
 
-According to analyzer.ctmesh.org. There are 125 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 124 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -14,6 +14,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | a103 | 1300 Post&#45;FN31id Observ |
 | 02e4 | AlfaMESH Mobile |
 | d08b | AlfaMESH V3 |
+| 4c0c | AlfaMESH V4 |
 | 0748 | AlfaMESH V4 no4 |
 | 4d07 | Barlow Mtn &#45; FN31gh |
 | d7f8 | Baron South &#45; FN31hd |
@@ -70,6 +71,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
+| f321 | Threenode Green |
 | 5e6c | TOaks |
 | 5033 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
