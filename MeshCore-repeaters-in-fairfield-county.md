@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 124 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -67,7 +67,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **6781** | **Ldetres East** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/67812966c5699db700155e5fa16d02c316e4aa2f4ded33c624b3006eea028d73) |
 | 646e | McRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/646e3fb272999d312a5eecb499cd59c066915283bb96f074bb04230c6447552e) |
 | 785f | MDB&#45;Solar&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/785f1140e886b8940d2b6843d31c375a390cf2f2274229c68c74a08d737237f3) |
-| 9635 | Mid Ridge&#95;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9635f051c5f526f99669304a452b619ccb942d922118765efaff45983b0219be) |
 | 3dc9 | MidTownTest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3dc945ebc960e8d9b7978cf4f712a679d60e28abf6dd0c9fcef8b7e5bb525c7b) |
 | **c82b** | **Millennium Falcon** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c82b3bbe5f24d32c52b6b222d52180cac580ff22b7750e88beae83bf57ea631b) |
 | 8bad | Mother Base |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8bade92421e62ffade9a1e684d3776aca3f73d0b0c1965426b0300e25166afeb) |
