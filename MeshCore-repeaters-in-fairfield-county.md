@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 122 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -100,7 +100,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
 | 40fe | Sunny |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/40fe2e1a3a74574371f9ef82341fe197ec666cba1ac0314fe46784eb8407c133) |
 | **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
-| 39b0 | TBLCntrObserver |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39b016321dc87389c7061526dad3e4ba60a3ab38a40fef1c63749129bac72ea2) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
 | **858b** | **TC&#45;GBARC RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
 | **71ad** | **The Academy** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71ad01230bc4a508f169590c6f7a9f95f78bb11123c20da7d558127ac287fb05) |
