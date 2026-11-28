@@ -1,8 +1,8 @@
-## Fairfield County coverage 79/122 = 64.75%
+## Fairfield County coverage 81/123 = 65.85%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 79 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 81 observed
 
-According to analyzer.ctmesh.org. There are 122 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 123 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -56,6 +56,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 312d | PeakMesh Green |
 | cbdf | Ponus Ave  &#45; FN31gd |
 | 42ee | Powells Hill &#45; FN31hf |
+| 171e | RF NF RPT |
 | 37fd | RI OEM RPT |
 | c335 | SARA W1EE&#45;FN31fb |
 | 66df | SMF Repeater |
@@ -76,6 +77,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 5033 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
+| 2aa2 | W1ORS &#45; FN31kf &#45;2 |
 | cf6b | W1QHFN31gk |
 | bb6a | W1ZAC BH PAMC Repeater |
 | 4387 | Westeros &#45; Mobile |

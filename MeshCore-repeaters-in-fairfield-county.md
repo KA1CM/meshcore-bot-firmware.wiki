@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 122 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -85,7 +85,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **cbdf** | **Ponus Ave  &#45; FN31gd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cbdf35b9ce3ab8d89d0267e201abc44c0502b196fe7cc6dc9942e5b92971de64) |
 | **42ee** | **Powells Hill &#45; FN31hf** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/42ee465a0ad245d19fbff67e1c2b22b7688e7fff35cdd5381f23667a98b9c444) |
 | ad75 | RAZ &#45; Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ad75350a701488b6989e6d2cf7f8409c84b260e5e2a4118ff8c3991b4a8b612a) |
-| 171e | RF NF RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/171e503d5f1a2ed3e844ac919369da594f7dc8cb1a6a14afb23171a4c14f37a7) |
+| **171e** | **RF NF RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/171e503d5f1a2ed3e844ac919369da594f7dc8cb1a6a14afb23171a4c14f37a7) |
 | **37fd** | **RI OEM RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/37fdb2342246fa66b6413f6bc573129f4de7c6f114eef3e932e4608a88686291) |
 | 0a54 | Rt15v4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0a54192057ea980f442e5c79ee4bafeb2a4c938365eb10c68c329d0e0ad5b768) |
 | 9f95 | Sandy Hook |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9f95edcc3c0bf37f8fa96610d1d322558d70c2039c9a0019528c987c3e82f1cc) |
@@ -112,7 +112,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **2da6** | **Trumbull Mall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2da63c57d3f58874834b0a63f9867fec12ac066153b06a069e85aee0032e9528) |
 | 396b | Tunxis Hill |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/396b5ef4cff4f6ce3dd67e39018bc3c687f817cc6c4cc183a0e9f8b4fd174cb4) |
 | e0d6 | W1JMA Test Rpt |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e0d61b74cfee7f35034a2c6e3bc5c8f7d86872b2ebb424393e7c7fa853b6e2aa) |
-| 2aa2 | W1ORS &#45; FN31kf &#45;2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
+| **2aa2** | **W1ORS &#45; FN31kf &#45;2** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
 | **cf6b** | **W1QHFN31gk** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
 | **bb6a** | **W1ZAC BH PAMC Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bb6abd1a95d2b90a2d745c138e82450587b971f78a43037624c7cedecaf32f06) |
 | 33c1 | W1ZAC QTH Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/33c134289b2e74e131dcee1ab3b71d3f7bfe2c119de88e8117d647c72ad4537f) |
@@ -126,6 +126,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |
 | **1b71** | **Westeros&#45;Storms&#45;End** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1b71b14ed6ea414b07932357fa7fecf620f95a2ff26dddfbca36f16776a68c91) |
+| 71a1 | Westeros&#45;Sunspear |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71a174084e78b938466a46238011fefe83f06b95348f9948ca148c1123c5e61d) |
 | **74e1** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/74e1cec38e08f1cdde42cb6d9be81d9e269efae0f4bb96a96ee8abab6449326b) |
 | **190c** | **Westeros&#45;Winterfell** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/190c878597083dd9de037a0423399067f78d8412d184e50acc706bb1db9992f4) |
 | **39d2** | **Wine01&#45;R** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39d24efc9dfd47181edbab6d092aba0329d26cc12f3bf65f82b9ddc15168abd8) |
