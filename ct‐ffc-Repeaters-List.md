@@ -21,12 +21,13 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 3a28 | Barrack Hill North RPT |
 | 45dd | Bedford School &#45; FN31id |
 | 74c5 | Bradley Park &#45; FN31ge |
-| d175 | Brookside &#45; FN31gc |
+| 312d | Brookside &#45; FN31gc |
 | b2d9 | Canoe Hill &#45; FN31gd |
 | 7c4f | Chestnut Hill &#45; FN31jf |
 | 8c3d | CJK RPT |
 | 20d8 | Core Values |
 | f924 | Corebell 3 dB |
+| d175 | Corebell Two Tone |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
@@ -53,7 +54,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 42b5 | Norwalk Merritt 7 Sta |
 | 8db9 | PCN Mobile Repeater |
 | 2aa6 | PeakMesh Black |
-| 312d | PeakMesh Green |
 | cbdf | Ponus Ave  &#45; FN31gd |
 | 42ee | Powells Hill &#45; FN31hf |
 | 171e | RF NF RPT |
