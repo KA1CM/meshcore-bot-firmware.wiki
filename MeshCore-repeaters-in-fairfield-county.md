@@ -54,7 +54,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
 | c5a9 | JLMC Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c5a9e0fae2b66255156349ba85b200244f7c562e09b4052156f926d6f824eb81) |
 | **4f5e** | **JMO&#45;RPTR&#45;DAR** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4f5e80d9f0eed2cd3e60b8b172eb35d391955a500383d74e4769c61ec432b4ce) |
-| **ce06** | **JMO&#45;RPTR&#45;ENW** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
+| ce06 | JMO&#45;RPTR&#45;ENW |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
 | 5829 | K1SZO Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5829bd0c9847ff1951e795c11f8895932f8da2b1933fc97d9dcf240e108693a2) |
 | 4497 | K1WAS Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/449798e1b27205881f5adbfee4b0b2d46d97336d9b30c60101af51b9d715b22d) |
@@ -120,11 +120,11 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
 | ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | **90bb** | **Westeros&#45;Harrenhal** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
-| **5bf2** | **Westeros&#45;Kings&#45;Landing** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
-| 1bee | Westeros&#45;Ranger 2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
+| 5bf2 | Westeros&#45;Kings&#45;Landing |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |
 | **1b71** | **Westeros&#45;Storms&#45;End** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1b71b14ed6ea414b07932357fa7fecf620f95a2ff26dddfbca36f16776a68c91) |
+| **1bee** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | 71a1 | Westeros&#45;Sunspear |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71a174084e78b938466a46238011fefe83f06b95348f9948ca148c1123c5e61d) |
 | **74e1** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/74e1cec38e08f1cdde42cb6d9be81d9e269efae0f4bb96a96ee8abab6449326b) |
 | 7ec6 | Westeros&#45;Sunspear |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/7ec6a38d8456fe1d02e031d18244a31306f087168db3fcae424fc4c08329b7c4) |
