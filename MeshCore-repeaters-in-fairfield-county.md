@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 123 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 122 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -14,7 +14,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
 | **d08b** | **AlfaMESH V3** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d08bc5c7a395fd349c4b9b322bdbb8d4858644c5ea8f3a6bb429f83b23fc9a95) |
 | **4c0c** | **AlfaMESH V4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
-| 4e54 | AlfaMESH V4 no2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4e54b08b507cdd7b24681bde0c6e705719052f9e8a1228bd7768eb910b0ceeff) |
 | **0748** | **AlfaMESH V4 no4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0748a04d250ecff97fd010a0656b972fe79941c1878aa05107de0e9ea14ad96b) |
 | adef | AlsoNotTheFeds |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/adef344b4f71479df6e7f9c7bcc1eb356705d7eab01b463db6d5a1bbeeac9edf) |
 | **4d07** | **Barlow Mtn &#45; FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d0712c5c89aff3194ff15658a264432f575709688778cdcc934ae4fe1c31c80) |
@@ -57,7 +56,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ce06 | JMO&#45;RPTR&#45;ENW |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
 | 5829 | K1SZO Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5829bd0c9847ff1951e795c11f8895932f8da2b1933fc97d9dcf240e108693a2) |
-| 4497 | K1WAS Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/449798e1b27205881f5adbfee4b0b2d46d97336d9b30c60101af51b9d715b22d) |
 | 9b31 | KC1 &#45; Atlavox Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9b3134552432da07f44ebe1b5e3b73c20777838b5665b0c7f8255000bc1410ae) |
 | 3ef1 | KC1UZCRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef19c15225600d402393ca03639f30a51d4236cb93652b9fb8f82c6d9fd9d3f) |
 | **1e26** | **KC1WSZ Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1e26a62d4dd0ba86895176451c4cdd110a184caf48fd51d9d8001153c468e7c6) |
@@ -66,6 +64,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ac9b** | **Lakeside &#45; FN31fd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ac9b815d4ad1fb95a0520ad2adf1b1b0803116f03d930eb019dc5f7e04adc9c7) |
 | **6781** | **Ldetres East** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/67812966c5699db700155e5fa16d02c316e4aa2f4ded33c624b3006eea028d73) |
 | 646e | McRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/646e3fb272999d312a5eecb499cd59c066915283bb96f074bb04230c6447552e) |
+| f674 | McRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f674d0de06abb58a0bc47073eb5157c3594f8e722c7012c5b8d0b41756ed6cbe) |
 | 785f | MDB&#45;Solar&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/785f1140e886b8940d2b6843d31c375a390cf2f2274229c68c74a08d737237f3) |
 | 3dc9 | MidTownTest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3dc945ebc960e8d9b7978cf4f712a679d60e28abf6dd0c9fcef8b7e5bb525c7b) |
 | **c82b** | **Millennium Falcon** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c82b3bbe5f24d32c52b6b222d52180cac580ff22b7750e88beae83bf57ea631b) |

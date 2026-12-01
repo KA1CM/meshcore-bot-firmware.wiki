@@ -1,8 +1,8 @@
-## Fairfield County coverage 80/123 = 65.04%
+## Fairfield County coverage 80/122 = 65.57%
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 80 observed
 
-According to analyzer.ctmesh.org. There are 123 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 122 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -61,7 +61,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 66df | SMF Repeater |
 | 185c | Southport &#45; FN31id |
 | d6fa | Southport MQTT Observer |
-| d50e | Southport 🌳peater |
 | bc46 | Sparkgap Relay |
 | e544 | Star Gazer 1 |
 | ce65 | Stratford Ct&#46; |
@@ -90,3 +89,4 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
+| d50e | 🌲 |
