@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 129 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 128 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -32,6 +32,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **7c4f** | **Chestnut Hill &#45; FN31jf** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/7c4f538695dec65c503820af4fb5a8bf81ec41e62ecb89156e3ae5e1fd81aae8) |
 | **8c3d** | **CJK RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c3dac119f7b0d36eaf1f29607d5edf0c568a67e8351c2403553aae96cb16fc7) |
 | **20d8** | **Core Values** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/20d8869614ef47b058e88351d098633f1691d1c8e2169afaba6507375982bf86) |
+| **f924** | **Corebell 3 dB** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f9241e653be484afdbd086773ffe6d6ff79fe320fcc8c9902d84d18326cfa837) |
 | **d175** | **Corebell Two Tone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d175e1b7ebc88e868c6aac9370e7667cb4d26cd97d00715db3e527e3cedb97db) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
@@ -121,7 +122,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **bb6a** | **W1ZAC BH PAMC Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bb6abd1a95d2b90a2d745c138e82450587b971f78a43037624c7cedecaf32f06) |
 | 33c1 | W1ZAC QTH Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/33c134289b2e74e131dcee1ab3b71d3f7bfe2c119de88e8117d647c72ad4537f) |
 | **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
-| dc71 | Westeros Raven 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/dc717cd1b6d5ee6611663a1994595cf8b431e8d7ca3aecc0f55e8ed643d701e9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
 | ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
@@ -132,7 +132,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **1b71** | **Westeros&#45;Storms&#45;End** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1b71b14ed6ea414b07932357fa7fecf620f95a2ff26dddfbca36f16776a68c91) |
 | **1bee** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | 71a1 | Westeros&#45;Sunspear |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71a174084e78b938466a46238011fefe83f06b95348f9948ca148c1123c5e61d) |
-| **74e1** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/74e1cec38e08f1cdde42cb6d9be81d9e269efae0f4bb96a96ee8abab6449326b) |
 | 7ec6 | Westeros&#45;Sunspear |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/7ec6a38d8456fe1d02e031d18244a31306f087168db3fcae424fc4c08329b7c4) |
 | **190c** | **Westeros&#45;Winterfell** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/190c878597083dd9de037a0423399067f78d8412d184e50acc706bb1db9992f4) |
 | **39d2** | **Wine01&#45;R** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39d24efc9dfd47181edbab6d092aba0329d26cc12f3bf65f82b9ddc15168abd8) |
