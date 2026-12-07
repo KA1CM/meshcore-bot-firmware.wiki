@@ -1,8 +1,8 @@
-## Fairfield County coverage 81/126 = 64.29%
+## Fairfield County coverage 81/128 = 63.28%
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 81 observed
 
-According to analyzer.ctmesh.org. There are 126 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 128 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -86,8 +86,8 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 85a8 | Westeros&#45;HighGarden |
 | 1b71 | Westeros&#45;Storms&#45;End |
 | 1bee | Westeros&#45;Sunspear |
-| 74e1 | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
 | 2987 | XUK RPT Ridgefield CT |
 | d50e | 🌲 |
+| 74e1. | Unknown |
