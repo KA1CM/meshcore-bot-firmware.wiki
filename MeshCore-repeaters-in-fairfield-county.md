@@ -35,6 +35,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **8c3d** | **CJK RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c3dac119f7b0d36eaf1f29607d5edf0c568a67e8351c2403553aae96cb16fc7) |
 | **20d8** | **Core Values** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/20d8869614ef47b058e88351d098633f1691d1c8e2169afaba6507375982bf86) |
 | **f924** | **Corebell 3 dB** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f9241e653be484afdbd086773ffe6d6ff79fe320fcc8c9902d84d18326cfa837) |
+| b123 | Corebell RAK |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b1232c06bf7c64b95c4dab95675f9bdb82d8047adecb7ac516aa1af0bbf2e980) |
 | **d175** | **Corebell Two Tone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d175e1b7ebc88e868c6aac9370e7667cb4d26cd97d00715db3e527e3cedb97db) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
@@ -43,7 +44,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **8375** | **Detres Bridgeport CT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8375df2cfcad32a2f7edefc8ea4ec4c25d11eea9c57964cbd78f497e884b9b04) |
 | 3a2d | Detres South Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2d9bc3b053aa579642813def1b45fe864c4d874332d1e3b0432c545458f1e7) |
 | **182d** | **Duck Farm FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/182d62f1d9bf3b63e05a748a8bf56883a3fd02aaa04ab67dcd7a04a945db6b81) |
-| **d553** | **Empire003LIGHTHOUSE Wes** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d5539ed8135d18f860ab72ca2be84348ad5380393cf8524b6d6a55282337602a) |
 | **8d65** | **Ernest Park &#45; FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8d65dec99db1e496ced27dabf97415a7c68cef9892274d6a4655ab6f663732c5) |
 | **5662** | **Farseer Inc** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/566256565c06faceb92123efec464b0717cab2af1aa4d8de9e438c9439b8ef09) |
 | 4391 | FCS Repeater 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4391c082ed382c8a2a3d3a9439db23ef7207c43f44c01fe1b52e147fcb15747c) |
@@ -61,7 +61,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
 | c5a9 | JLMC Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c5a9e0fae2b66255156349ba85b200244f7c562e09b4052156f926d6f824eb81) |
 | **4f5e** | **JMO&#45;RPTR&#45;DAR** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4f5e80d9f0eed2cd3e60b8b172eb35d391955a500383d74e4769c61ec432b4ce) |
-| ce06 | JMO&#45;RPTR&#45;ENW |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
+| **ce06** | **JMO&#45;RPTR&#45;ENW** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
 | 5829 | K1SZO Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5829bd0c9847ff1951e795c11f8895932f8da2b1933fc97d9dcf240e108693a2) |
 | 9b31 | KC1 &#45; Atlavox Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9b3134552432da07f44ebe1b5e3b73c20777838b5665b0c7f8255000bc1410ae) |
