@@ -1,8 +1,8 @@
-## Fairfield County coverage 82/128 = 64.06%
+## Fairfield County coverage 83/129 = 64.34%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 82 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 83 observed
 
-According to analyzer.ctmesh.org. There are 128 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 129 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -27,6 +27,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 8c3d | CJK RPT |
 | 20d8 | Core Values |
 | f924 | Corebell 3 dB |
+| 5033 | Corebell SMA |
 | d175 | Corebell Two Tone |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
@@ -48,6 +49,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 35c7 | KD2SGR&#45;R1 |
 | ac9b | Lakeside &#45; FN31fd |
 | c82b | Millennium Falcon |
+| d6b4 | NI1Q&#45;Repeater |
 | 847f | North Cranbury |
 | 9581 | North Stamford &#45; FN31fd |
 | 42b5 | Norwalk Merritt 7 Sta |
@@ -70,9 +72,8 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
-| f321 | Threenode Green |
 | 5e6c | TOaks |
-| 5033 | Tomahawk &#45; FN31ik |
+| f321 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
 | 259c | W1JMA 1W Repeater |
