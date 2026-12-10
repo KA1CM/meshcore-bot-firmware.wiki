@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 129 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 132 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -14,8 +14,10 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
 | **d08b** | **AlfaMESH V3** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d08bc5c7a395fd349c4b9b322bdbb8d4858644c5ea8f3a6bb429f83b23fc9a95) |
 | **4c0c** | **AlfaMESH V4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
+| 4e54 | AlfaMESH V4 no2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4e54b08b507cdd7b24681bde0c6e705719052f9e8a1228bd7768eb910b0ceeff) |
 | **0748** | **AlfaMESH V4 no4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0748a04d250ecff97fd010a0656b972fe79941c1878aa05107de0e9ea14ad96b) |
 | adef | AlsoNotTheFeds |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/adef344b4f71479df6e7f9c7bcc1eb356705d7eab01b463db6d5a1bbeeac9edf) |
+| 8c26 | BAG&#45;END |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c26f3c4e6fa8e0486bed498b3683125e1b763a19eff94dd4d55a8a91ce2b484) |
 | **4d07** | **Barlow Mtn &#45; FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d0712c5c89aff3194ff15658a264432f575709688778cdcc934ae4fe1c31c80) |
 | **d7f8** | **Baron South &#45; FN31hd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d7f8ae67e65d3fdc6030d943024649f36b39c22be2a4ec1a0c6b65bf5d48be5c) |
 | **3a28** | **Barrack Hill North RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2885a155202b50172af1a4a9ee7645b0672c1b1f314b4c10b6ac7de03bc753) |
@@ -40,7 +42,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **d175** | **Corebell Two Tone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d175e1b7ebc88e868c6aac9370e7667cb4d26cd97d00715db3e527e3cedb97db) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
-| 863c | Cromwell V4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/863c76996a8ec055d1e534be94b18fb671c8319d608cf79871e79ffc1f8565fa) |
 | **3ef4** | **Detres 2 Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef4952f112b8325d282d5b3e0ec013583c32709734c404a6a7086642e603a92) |
 | **8375** | **Detres Bridgeport CT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8375df2cfcad32a2f7edefc8ea4ec4c25d11eea9c57964cbd78f497e884b9b04) |
 | 3a2d | Detres South Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2d9bc3b053aa579642813def1b45fe864c4d874332d1e3b0432c545458f1e7) |
@@ -65,9 +66,10 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ce06** | **JMO&#45;RPTR&#45;ENW** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
 | 5829 | K1SZO Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5829bd0c9847ff1951e795c11f8895932f8da2b1933fc97d9dcf240e108693a2) |
+| 4497 | K1WAS Observer |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/449798e1b27205881f5adbfee4b0b2d46d97336d9b30c60101af51b9d715b22d) |
 | 9b31 | KC1 &#45; Atlavox Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9b3134552432da07f44ebe1b5e3b73c20777838b5665b0c7f8255000bc1410ae) |
 | 3ef1 | KC1UZCRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef19c15225600d402393ca03639f30a51d4236cb93652b9fb8f82c6d9fd9d3f) |
-| **1e26** | **KC1WSZ Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1e26a62d4dd0ba86895176451c4cdd110a184caf48fd51d9d8001153c468e7c6) |
+| 1e26 | KC1WSZ Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1e26a62d4dd0ba86895176451c4cdd110a184caf48fd51d9d8001153c468e7c6) |
 | 351f | KC1ZOG&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/351fd0f9db62a0eeb57d30abceec1c9b2dddf1261ca38bd8fd3d38c77f738d06) |
 | **35c7** | **KD2SGR&#45;R1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/35c71ed2c1c65c4ef15c3e35067e3d67cc33ef9590e55a4af099f872a8b3d4a1) |
 | **ac9b** | **Lakeside &#45; FN31fd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ac9b815d4ad1fb95a0520ad2adf1b1b0803116f03d930eb019dc5f7e04adc9c7) |
@@ -129,6 +131,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | 90bb | Westeros&#45;Harrenhal |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
 | 5bf2 | Westeros&#45;Kings&#45;Landing |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
+| ce50 | Westeros&#45;Kings&#45;Lnd&#45;Rave |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce50abb62108ff0f6d1e5d7d6863efca986dcbdbb5a697b6914ae2747970d0fb) |
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |
 | **1b71** | **Westeros&#45;Storms&#45;End** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1b71b14ed6ea414b07932357fa7fecf620f95a2ff26dddfbca36f16776a68c91) |
