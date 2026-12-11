@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 132 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 133 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -9,9 +9,10 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | Hash | Full name | ct-ffc observed | Node |
 | --- | --- | :---: | --- |
 | **b31f** | **1300 Post&#45;FN31id** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b31fb3af9f985b962fc93f714c9ba157ff780dfc18f864c7e8e5c7e1e090bd3e) |
-| **a103** | **1300 Post&#45;FN31id Observ** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1037ed632fda2ef046529da39357e8f1ec781e458b09a2dd99d87a99cfefdbc) |
+| a103 | 1300 Post&#45;FN31id Observ |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1037ed632fda2ef046529da39357e8f1ec781e458b09a2dd99d87a99cfefdbc) |
 | e4a5 | 18 kilowatt 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e4a59721e06bc1981e029661b4321a528993a95bbe89e520841d6e0a71d97469) |
 | 6f14 | 30MVD |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/6f145093a60e4489a8e8b56e7e879bbb5b103e4f21a3d60c6064184fff2fd5e1) |
+| f438 | AlfaMESH 1W |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f438a147cb936787b078c3d1342f2e0337c14da7991252294bddc664ec8d900e) |
 | **d08b** | **AlfaMESH V3** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d08bc5c7a395fd349c4b9b322bdbb8d4858644c5ea8f3a6bb429f83b23fc9a95) |
 | **4c0c** | **AlfaMESH V4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4c0c5bca90cb8215a427da8bcc95c52b72a72d08401a4061c6cfbb7da708635c) |
 | 4e54 | AlfaMESH V4 no2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4e54b08b507cdd7b24681bde0c6e705719052f9e8a1228bd7768eb910b0ceeff) |
@@ -128,7 +129,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
-| ea25 | Westeros&#45;Dragonstone |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
+| **ea25** | **Westeros&#45;Dragonstone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | 90bb | Westeros&#45;Harrenhal |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
 | 5bf2 | Westeros&#45;Kings&#45;Landing |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5bf2e122a661ef9e0a2322b252aaeed986d9b507336e2e1d9044d6217376f55a) |
 | ce50 | Westeros&#45;Kings&#45;Lnd&#45;Rave |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce50abb62108ff0f6d1e5d7d6863efca986dcbdbb5a697b6914ae2747970d0fb) |

@@ -1,8 +1,8 @@
-## Fairfield County coverage 82/132 = 62.12%
+## Fairfield County coverage 82/133 = 61.65%
 
 Observed forwarding ct-ffc repeaters · Last 30 days · 82 observed
 
-According to analyzer.ctmesh.org. There are 132 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 133 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -11,7 +11,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | Hash | Full name |
 | --- | --- |
 | b31f | 1300 Post&#45;FN31id |
-| a103 | 1300 Post&#45;FN31id Observ |
 | 02e4 | AlfaMESH Mobile |
 | d08b | AlfaMESH V3 |
 | 4c0c | AlfaMESH V4 |
@@ -33,7 +32,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
 | 182d | Duck Farm FN31ie |
-| d553 | Empire003LIGHTHOUSE Wes |
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
 | 44b1 | Fire Hill Rpt FN31gh |
@@ -83,6 +81,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 3646 | Westeros &#45; The Wall |
 | e473 | Westeros&#45;Blackwater Bay |
 | c049 | Westeros&#45;Castle&#45;Black |
+| ea25 | Westeros&#45;Dragonstone |
 | 85a8 | Westeros&#45;HighGarden |
 | 1b71 | Westeros&#45;Storms&#45;End |
 | 1bee | Westeros&#45;Sunspear |
@@ -92,3 +91,4 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | d50e | 🌲 |
 | 6781. | Unknown |
 | 74e1. | Unknown |
+| d553. | Unknown |
