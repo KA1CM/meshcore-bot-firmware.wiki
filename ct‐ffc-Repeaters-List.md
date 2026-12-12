@@ -1,8 +1,8 @@
-## Fairfield County coverage 82/133 = 61.65%
+## Fairfield County coverage 81/135 = 60.00%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 82 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 81 observed
 
-According to analyzer.ctmesh.org. There are 133 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 135 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -31,7 +31,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
-| 182d | Duck Farm FN31ie |
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
 | 44b1 | Fire Hill Rpt FN31gh |
