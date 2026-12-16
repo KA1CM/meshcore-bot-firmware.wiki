@@ -1,8 +1,8 @@
-## Fairfield County coverage 81/104 = 77.88%
+## Fairfield County coverage 79/97 = 81.44%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 81 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 79 observed
 
-According to analyzer.ctmesh.org. There are 104 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 97 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -58,6 +58,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | c335 | SARA W1EE&#45;FN31fb |
 | 66df | SMF Repeater |
 | 185c | Southport &#45; FN31id |
+| d6fa | Southport MQTT Observer |
 | bc46 | Sparkgap Relay |
 | e544 | Star Gazer 1 |
 | ce65 | Stratford Ct&#46; |
@@ -75,7 +76,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2aa2 | W1ORS &#45; FN31kf &#45;2 |
 | cf6b | W1QHFN31gk |
 | bb6a | W1ZAC BH PAMC Repeater |
-| 4387 | Westeros &#45; Mobile |
 | 3646 | Westeros &#45; The Wall |
 | e473 | Westeros&#45;Blackwater Bay |
 | c049 | Westeros&#45;Castle&#45;Black |
@@ -86,8 +86,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
 | 2987 | XUK RPT Ridgefield CT |
-| d50e | 🌲 |
 | 6781. | Unknown |
 | 74e1. | Unknown |
 | d553. | Unknown |
-| d6fa. | Unknown |
