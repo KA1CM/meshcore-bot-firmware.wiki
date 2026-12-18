@@ -1,8 +1,8 @@
-## Fairfield County coverage 79/106 = 74.53%
+## Fairfield County coverage 78/103 = 75.73%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 79 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 78 observed
 
-According to analyzer.ctmesh.org. There are 106 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 103 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -14,7 +14,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | a103 | 1300 Post&#45;FN31id Observ |
 | 02e4 | AlfaMESH Mobile |
 | d08b | AlfaMESH V3 |
-| 4c0c | AlfaMESH V4 |
 | 0748 | AlfaMESH V4 no4 |
 | 4d07 | Barlow Mtn &#45; FN31gh |
 | d7f8 | Baron South &#45; FN31hd |
@@ -58,7 +57,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | c335 | SARA W1EE&#45;FN31fb |
 | 66df | SMF Repeater |
 | 185c | Southport &#45; FN31id |
-| d6fa | Southport MQTT Observer |
 | bc46 | Sparkgap Relay |
 | e544 | Star Gazer 1 |
 | ce65 | Stratford Ct&#46; |
@@ -80,12 +78,13 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | e473 | Westeros&#45;Blackwater Bay |
 | c049 | Westeros&#45;Castle&#45;Black |
 | ea25 | Westeros&#45;Dragonstone |
-| 85a8 | Westeros&#45;HighGarden |
 | 1b71 | Westeros&#45;Storms&#45;End |
 | 1bee | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
 | 2987 | XUK RPT Ridgefield CT |
+| 4c0c. | Unknown |
 | 6781. | Unknown |
 | 74e1. | Unknown |
+| 85a8. | Unknown |
 | d553. | Unknown |
