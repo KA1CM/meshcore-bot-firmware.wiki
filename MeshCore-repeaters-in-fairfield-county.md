@@ -1,4 +1,4 @@
-According to analyzer.ctmesh.org, there are 103 active repeaters in Fairfield County.
+According to analyzer.ctmesh.org, there are 104 active repeaters in Fairfield County.
 
 Active means observed relay activity within the Analyzer's 24-hour window. Locations are checked against the traditional Fairfield County boundary. Companions are excluded.
 
@@ -26,22 +26,21 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **7c4f** | **Chestnut Hill &#45; FN31jf** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/7c4f538695dec65c503820af4fb5a8bf81ec41e62ecb89156e3ae5e1fd81aae8) |
 | **8c3d** | **CJK RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c3dac119f7b0d36eaf1f29607d5edf0c568a67e8351c2403553aae96cb16fc7) |
 | **20d8** | **Core Values** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/20d8869614ef47b058e88351d098633f1691d1c8e2169afaba6507375982bf86) |
+| **d175** | **Corebell Two Tone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d175e1b7ebc88e868c6aac9370e7667cb4d26cd97d00715db3e527e3cedb97db) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
 | **3ef4** | **Detres 2 Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef4952f112b8325d282d5b3e0ec013583c32709734c404a6a7086642e603a92) |
 | **8375** | **Detres Bridgeport CT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8375df2cfcad32a2f7edefc8ea4ec4c25d11eea9c57964cbd78f497e884b9b04) |
 | 0345 | Detres South |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0345ffee463a4e12a06df88b7ceca788a26dc99e3831f13d5122121908ff44c5) |
-| 3a2d | Detres South Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3a2d9bc3b053aa579642813def1b45fe864c4d874332d1e3b0432c545458f1e7) |
 | 182d | Duck Farm FN31ie |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/182d62f1d9bf3b63e05a748a8bf56883a3fd02aaa04ab67dcd7a04a945db6b81) |
 | **8d65** | **Ernest Park &#45; FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8d65dec99db1e496ced27dabf97415a7c68cef9892274d6a4655ab6f663732c5) |
-| 861a | Fairfield&#45;Bird |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/861a3b0740c2d42138c08f1c44b668c1aa21f029c558b644a2f1fd5d952196cd) |
 | **5662** | **Farseer Inc** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/566256565c06faceb92123efec464b0717cab2af1aa4d8de9e438c9439b8ef09) |
-| 4391 | FCS Repeater 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4391c082ed382c8a2a3d3a9439db23ef7207c43f44c01fe1b52e147fcb15747c) |
 | **44b1** | **Fire Hill Rpt FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/44b136c1fbde0add6436e91b33bffbabed6edbb031b095901b616d581bf576ac) |
 | a6b8 | FireFly&#95;Inara |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a6b8702e076d33fa90df743c86d92e94ad005cbce30b180e130b3ec6ba2271f8) |
 | **a122** | **GBARC Park Ave FN31je** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1221a3441fe96bb2ba086c643c1749494d2b2857fd9f1389d1609596337773e) |
 | **366e** | **GBARC SVMC Yagi 242** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/366ea12ec46cbe352796af4f8ce91769188e87bd92b7010208068a7e58abd9e6) |
 | 8e59 | GNARC NWK Hosp &#45;FN31gc |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8e59e58b8aa10d44d42d3da7a9bde061662d9195cca7f14c1471bbc83abfae10) |
+| bacf | HC1HPC&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bacf4f47d5dabe44882fc298d2d52976711882f94b48612d96bc876d071de378) |
 | a3e8 | Heltec V3 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3e881c8c37344cf9028c77ecd0b9b3c48b5c94e8be6cc17c445db70844cea2f) |
 | **0ddf** | **Jacksons Lighthouse** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0ddf57961a0f4302965a05ada8754ee2fab54ac7f36cd377bb5a006083f81333) |
 | 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
@@ -65,6 +64,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2d34 | N1MRD FN31ih |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2d34b1e6eda55b51ead996ace34847889c289c55376a92114f8df23cf40a68fa) |
 | 5a46 | N1ZU &#47; 77 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5a46519a2143e81ef6b9a539ad3a6b6035c2a5d4ec7ef061d61854aa8549e17a) |
 | f872 | NF JGM RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f87252dcdf022f2763e9cc02eb88f11dd00110d7056d5d306b9c824183af68be) |
+| **d6b4** | **NI1Q&#45;Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d6b4ca1c367a7a19d1a37b38d94da23fc7540c3e0483f6a54fa15c0c48292154) |
 | **847f** | **North Cranbury** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/847fd31ed888428e1f408785d04d0abd118a2c55d7d0d1f8d741dd15a6dbf0be) |
 | **9581** | **North Stamford &#45; FN31fd** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9581a923362bf9e85893b5ec865e86833be09f084a39221bbdee09f85c496bd2) |
 | **42b5** | **Norwalk Merritt 7 Sta** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/42b5393595b95ed43c3d196b397a6260d1e42aa07cbbe8ae694a68988621c1f3) |
@@ -75,7 +75,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **171e** | **RF NF RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/171e503d5f1a2ed3e844ac919369da594f7dc8cb1a6a14afb23171a4c14f37a7) |
 | **37fd** | **RI OEM RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/37fdb2342246fa66b6413f6bc573129f4de7c6f114eef3e932e4608a88686291) |
 | e87b | Ridgefield&#45;M6 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e87b195dbe3045c9085c7ccda3f4ba84f10bcc65767ab77dd1d4ad2a3cae3e2f) |
-| 0a54 | Rt15v4 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0a54192057ea980f442e5c79ee4bafeb2a4c938365eb10c68c329d0e0ad5b768) |
 | **c335** | **SARA W1EE&#45;FN31fb** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c33551bd8b55be3244657749d746e285ca4ad4dd8ba2fe23e0946e428cb1478f) |
 | fb06 | Signal 0 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/fb06ed0c875e5598678bc2ccdba922b69b2d4e0d99ef8d2b54eb0370a2f07019) |
 | **66df** | **SMF Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/66dfaf07f4683f589a7c119d5898ea6037e2fb38e97f238cb60957e87f159c07) |
@@ -85,6 +84,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **e544** | **Star Gazer 1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e54466f704b715fd85d96e39ce9fd60f69f649710deead729d334904e9aadec8) |
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
+| 40fe | Sunny |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/40fe2e1a3a74574371f9ef82341fe197ec666cba1ac0314fe46784eb8407c133) |
 | **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
 | **858b** | **TC&#45;GBARC RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
@@ -97,7 +97,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **2da6** | **Trumbull Mall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2da63c57d3f58874834b0a63f9867fec12ac066153b06a069e85aee0032e9528) |
 | 396b | Tunxis Hill |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/396b5ef4cff4f6ce3dd67e39018bc3c687f817cc6c4cc183a0e9f8b4fd174cb4) |
 | **2aa2** | **W1ORS &#45; FN31kf &#45;2** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
-| **cf6b** | **W1QHFN31gk** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
+| cf6b | W1QHFN31gk |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
 | **bb6a** | **W1ZAC BH PAMC Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bb6abd1a95d2b90a2d745c138e82450587b971f78a43037624c7cedecaf32f06) |
 | **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
@@ -110,4 +110,5 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **1bee** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | **190c** | **Westeros&#45;Winterfell** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/190c878597083dd9de037a0423399067f78d8412d184e50acc706bb1db9992f4) |
 | **39d2** | **Wine01&#45;R** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39d24efc9dfd47181edbab6d092aba0329d26cc12f3bf65f82b9ddc15168abd8) |
+| 4d1c | XF51&#95;Rptr |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d1c56d60524e4e7d5bad8d0947455fc5393f2cb2628ad30be3c890950eea191) |
 | **2987** | **XUK RPT Ridgefield CT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/298798732d47c9a47c82a96efb9f518415d2badbed300b9642245e458b5881af) |
