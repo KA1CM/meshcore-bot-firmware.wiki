@@ -1,8 +1,8 @@
-## Fairfield County coverage 76/108 = 70.37%
+## Fairfield County coverage 74/109 = 67.89%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 76 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 74 observed
 
-According to analyzer.ctmesh.org. There are 108 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 109 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -66,7 +66,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
-| 5e6c | TOaks |
 | f321 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
@@ -84,5 +83,4 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 2987 | XUK RPT Ridgefield CT |
 | 4c0c. | Unknown |
 | 6781. | Unknown |
-| 74e1. | Unknown |
 | 85a8. | Unknown |
