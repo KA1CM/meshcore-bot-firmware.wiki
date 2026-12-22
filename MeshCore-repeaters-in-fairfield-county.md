@@ -13,6 +13,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | e4a5 | 18 kilowatt 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e4a59721e06bc1981e029661b4321a528993a95bbe89e520841d6e0a71d97469) |
 | f438 | AlfaMESH 1W |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f438a147cb936787b078c3d1342f2e0337c14da7991252294bddc664ec8d900e) |
 | 4e54 | AlfaMESH V4 no2 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4e54b08b507cdd7b24681bde0c6e705719052f9e8a1228bd7768eb910b0ceeff) |
+| 539a | AlfaMESH V4 no3 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/539a8577ec01ed2a9250a7db67c9b6af056f332e1e43aa3ec53f0a57dbaa79ef) |
 | **0748** | **AlfaMESH V4 no4** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0748a04d250ecff97fd010a0656b972fe79941c1878aa05107de0e9ea14ad96b) |
 | adef | AlsoNotTheFeds |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/adef344b4f71479df6e7f9c7bcc1eb356705d7eab01b463db6d5a1bbeeac9edf) |
 | **4d07** | **Barlow Mtn &#45; FN31gh** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d0712c5c89aff3194ff15658a264432f575709688778cdcc934ae4fe1c31c80) |
@@ -29,7 +30,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **7c4f** | **Chestnut Hill &#45; FN31jf** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/7c4f538695dec65c503820af4fb5a8bf81ec41e62ecb89156e3ae5e1fd81aae8) |
 | **8c3d** | **CJK RPT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8c3dac119f7b0d36eaf1f29607d5edf0c568a67e8351c2403553aae96cb16fc7) |
 | **20d8** | **Core Values** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/20d8869614ef47b058e88351d098633f1691d1c8e2169afaba6507375982bf86) |
-| **5033** | **Corebell SMA** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5033f46ebff593539b077bbf9e9ac4f9ff65d52574b853d0e924e741fc8d81a2) |
 | a3f7 | CoveS1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3f7c636f9e9089f55d5ea120c949401f908b3573da03232cf7e250d2a53c00f) |
 | **da82** | **Cromwell RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/da824d248f8a343482c436e3bee16d1c08abf2ee93aacb54e587c134dc640faa) |
 | eca6 | Darien FD &#45; Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/eca66f73187a023f698623815eec901c83e907635df1b05122821f592fc98dd1) |
@@ -40,6 +40,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **8d65** | **Ernest Park &#45; FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8d65dec99db1e496ced27dabf97415a7c68cef9892274d6a4655ab6f663732c5) |
 | 861a | Fairfield&#45;Bird |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/861a3b0740c2d42138c08f1c44b668c1aa21f029c558b644a2f1fd5d952196cd) |
 | **5662** | **Farseer Inc** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/566256565c06faceb92123efec464b0717cab2af1aa4d8de9e438c9439b8ef09) |
+| 4391 | FCS Repeater 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4391c082ed382c8a2a3d3a9439db23ef7207c43f44c01fe1b52e147fcb15747c) |
 | a6b8 | FireFly&#95;Inara |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a6b8702e076d33fa90df743c86d92e94ad005cbce30b180e130b3ec6ba2271f8) |
 | **a122** | **GBARC Park Ave FN31je** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1221a3441fe96bb2ba086c643c1749494d2b2857fd9f1389d1609596337773e) |
 | **366e** | **GBARC SVMC Yagi 242** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/366ea12ec46cbe352796af4f8ce91769188e87bd92b7010208068a7e58abd9e6) |
@@ -47,12 +48,10 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | bacf | HC1HPC&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bacf4f47d5dabe44882fc298d2d52976711882f94b48612d96bc876d071de378) |
 | a3e8 | Heltec V3 Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a3e881c8c37344cf9028c77ecd0b9b3c48b5c94e8be6cc17c445db70844cea2f) |
 | **0ddf** | **Jacksons Lighthouse** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0ddf57961a0f4302965a05ada8754ee2fab54ac7f36cd377bb5a006083f81333) |
-| 2254 | JGS MC RP Stratford 01 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/225420b33b0e636cd9b10e44a164bb06713e92faa2c93e1ea0ad48257a9ad970) |
 | c5a9 | JLMC Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c5a9e0fae2b66255156349ba85b200244f7c562e09b4052156f926d6f824eb81) |
 | **4f5e** | **JMO&#45;RPTR&#45;DAR** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4f5e80d9f0eed2cd3e60b8b172eb35d391955a500383d74e4769c61ec432b4ce) |
 | **ce06** | **JMO&#45;RPTR&#45;ENW** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce06f433f5bb2b04a66d0d8e8ebfaeb99c50713abf93de5e55dc9be2f7fd56d4) |
 | d8d0 | K1IC RAK Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/d8d03705494ea8d6de2aebe9980b044e68c349dce4521a58327262199c9ceb95) |
-| 9b31 | KC1 &#45; Atlavox Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9b3134552432da07f44ebe1b5e3b73c20777838b5665b0c7f8255000bc1410ae) |
 | 3ef1 | KC1UZCRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3ef19c15225600d402393ca03639f30a51d4236cb93652b9fb8f82c6d9fd9d3f) |
 | 1e26 | KC1WSZ Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1e26a62d4dd0ba86895176451c4cdd110a184caf48fd51d9d8001153c468e7c6) |
 | 351f | KC1ZOG&#45;RPT |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/351fd0f9db62a0eeb57d30abceec1c9b2dddf1261ca38bd8fd3d38c77f738d06) |
@@ -62,7 +61,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | c719 | Maple Tree |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c719c357388b1a011826890f32a2a27005ecc8de837e9bf736bb882401864b27) |
 | f674 | McRepeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f674d0de06abb58a0bc47073eb5157c3594f8e722c7012c5b8d0b41756ed6cbe) |
 | 785f | MDB&#45;Solar&#45;Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/785f1140e886b8940d2b6843d31c375a390cf2f2274229c68c74a08d737237f3) |
-| 1510 | MeshOne&#45;Newtown Repeate |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1510dee44da33016336a48f85e500850a59435833460894a4f51049613df74d2) |
+| **1510** | **MeshOne&#45;Newtown Repeate** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1510dee44da33016336a48f85e500850a59435833460894a4f51049613df74d2) |
 | 3dc9 | MidTownTest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3dc945ebc960e8d9b7978cf4f712a679d60e28abf6dd0c9fcef8b7e5bb525c7b) |
 | **c82b** | **Millennium Falcon** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c82b3bbe5f24d32c52b6b222d52180cac580ff22b7750e88beae83bf57ea631b) |
 | 8bad | Mother Base |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8bade92421e62ffade9a1e684d3776aca3f73d0b0c1965426b0300e25166afeb) |
@@ -92,15 +91,16 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **e544** | **Star Gazer 1** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e54466f704b715fd85d96e39ce9fd60f69f649710deead729d334904e9aadec8) |
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
+| 40fe | Sunny |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/40fe2e1a3a74574371f9ef82341fe197ec666cba1ac0314fe46784eb8407c133) |
+| b391 | T&#45;Beam 1W Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b39115956df815f36dd40e3ac04ee0a1adad8a745e847b150b7b513d0a50263d) |
 | **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
-| **858b** | **TC&#45;GBARC RAK4631** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
+| 858b | TC&#45;GBARC RAK4631 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
 | **71ad** | **The Academy** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/71ad01230bc4a508f169590c6f7a9f95f78bb11123c20da7d558127ac287fb05) |
 | **1ef7** | **The Manor** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1ef7b39acd52a922398dda36cec90e7ee561a9f6ff49377be1375b73688bd310) |
 | f0d0 | TheWatcherInTheWater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f0d08137419276826ca72e98253cc0ecab63605471ba0603268de7cd80b19d06) |
 | 5e6c | TOaks |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5e6c23f6838d890c1729d8000a66e34ac2638d8e0e50cdac68b5b0d9ae625f0f) |
 | **f321** | **Tomahawk &#45; FN31ik** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/f3214aad66d63ce656665313692586a9f2b299f7187558eddb623f456297fb8c) |
-| **38c6** | **Trumbull Main St&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/38c6f06ef2b2cecb34ad3f810c0bf9bf2aa2383d276487d2b18b03006645aa49) |
 | 396b | Tunxis Hill |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/396b5ef4cff4f6ce3dd67e39018bc3c687f817cc6c4cc183a0e9f8b4fd174cb4) |
 | **2aa2** | **W1ORS &#45; FN31kf &#45;2** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
 | cf6b | W1QHFN31gk |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
@@ -108,7 +108,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
-| **ea25** | **Westeros&#45;Dragonstone** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ea252167ff0c854e1a7e37ecc222a338f67c23c92071c32f5ba2de9bb0305bc3) |
 | 90bb | Westeros&#45;Harrenhal |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
 | 9354 | Westeros&#45;Riverun |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/9354d4da9a73469434ccc39e4d279e325354a18521251b7e7573667b03e03030) |
 | 8fb4 | Westeros&#45;Rooks&#45;Rest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8fb4cb4c496f2e2b92087921957355cbe34f04dba453d6fe801c13de52522e72) |
@@ -116,4 +115,5 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **1bee** | **Westeros&#45;Sunspear** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/1bee1449e9a8f04d95007c0e27900caf1ad9fa73d99ce368216650e311462a40) |
 | **190c** | **Westeros&#45;Winterfell** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/190c878597083dd9de037a0423399067f78d8412d184e50acc706bb1db9992f4) |
 | **39d2** | **Wine01&#45;R** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39d24efc9dfd47181edbab6d092aba0329d26cc12f3bf65f82b9ddc15168abd8) |
+| 4d1c | XF51&#95;Rptr |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4d1c56d60524e4e7d5bad8d0947455fc5393f2cb2628ad30be3c890950eea191) |
 | **2987** | **XUK RPT Ridgefield CT** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/298798732d47c9a47c82a96efb9f518415d2badbed300b9642245e458b5881af) |

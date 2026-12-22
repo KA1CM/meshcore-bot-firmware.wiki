@@ -1,6 +1,6 @@
-## Fairfield County coverage 74/109 = 67.89%
+## Fairfield County coverage 72/109 = 66.06%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 74 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 72 observed
 
 According to analyzer.ctmesh.org. There are 109 active repeaters in Fairfield county.
 
@@ -35,7 +35,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 44b1 | Fire Hill Rpt FN31gh |
 | 0d29 | FlexSolar 915 |
 | ee53 | FlexSolar SMA |
-| 560f | floji X1 |
 | a122 | GBARC Park Ave FN31je |
 | 366e | GBARC SVMC Yagi 242 |
 | 0ddf | Jacksons Lighthouse |
@@ -43,6 +42,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | ce06 | JMO&#45;RPTR&#45;ENW |
 | 35c7 | KD2SGR&#45;R1 |
 | ac9b | Lakeside &#45; FN31fd |
+| 1510 | MeshOne&#45;Newtown Repeate |
 | c82b | Millennium Falcon |
 | d6b4 | NI1Q&#45;Repeater |
 | 847f | North Cranbury |
@@ -63,7 +63,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 22f4 | Stratford Ct&#46; Yagi 015 |
 | 0883. | SUPER&#95;SQUIRREL 🐿️ |
 | 39aa | Taunton Hill &#45; FN31hj |
-| 858b | TC&#45;GBARC RAK4631 |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
 | f321 | Tomahawk &#45; FN31ik |
@@ -76,11 +75,10 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | e473 | Westeros&#45;Blackwater Bay |
 | c049 | Westeros&#45;Castle&#45;Black |
 | ea25 | Westeros&#45;Dragonstone |
+| 85a8 | Westeros&#45;HighGarden |
 | 1b71 | Westeros&#45;Storms&#45;End |
 | 1bee | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
 | 2987 | XUK RPT Ridgefield CT |
 | 4c0c. | Unknown |
-| 6781. | Unknown |
-| 85a8. | Unknown |
