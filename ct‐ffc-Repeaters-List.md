@@ -1,8 +1,8 @@
-## Fairfield County coverage 72/109 = 66.06%
+## Fairfield County coverage 69/110 = 62.73%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 72 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 69 observed
 
-According to analyzer.ctmesh.org. There are 109 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 110 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -33,8 +33,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
 | 44b1 | Fire Hill Rpt FN31gh |
-| 0d29 | FlexSolar 915 |
-| ee53 | FlexSolar SMA |
 | a122 | GBARC Park Ave FN31je |
 | 366e | GBARC SVMC Yagi 242 |
 | 0ddf | Jacksons Lighthouse |
@@ -49,7 +47,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 9581 | North Stamford &#45; FN31fd |
 | 42b5 | Norwalk Merritt 7 Sta |
 | 8db9 | PCN Mobile Repeater |
-| 2aa6 | PeakMesh Black |
 | cbdf | Ponus Ave  &#45; FN31gd |
 | 42ee | Powells Hill &#45; FN31hf |
 | 171e | RF NF RPT |
