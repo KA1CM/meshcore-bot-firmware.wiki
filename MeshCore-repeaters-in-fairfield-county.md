@@ -37,8 +37,9 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 0345 | Detres South |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/0345ffee463a4e12a06df88b7ceca788a26dc99e3831f13d5122121908ff44c5) |
 | **182d** | **Duck Farm FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/182d62f1d9bf3b63e05a748a8bf56883a3fd02aaa04ab67dcd7a04a945db6b81) |
 | **8d65** | **Ernest Park &#45; FN31ie** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8d65dec99db1e496ced27dabf97415a7c68cef9892274d6a4655ab6f663732c5) |
-| 861a | Fairfield&#45;Bird |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/861a3b0740c2d42138c08f1c44b668c1aa21f029c558b644a2f1fd5d952196cd) |
+| **861a** | **Fairfield&#45;Bird** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/861a3b0740c2d42138c08f1c44b668c1aa21f029c558b644a2f1fd5d952196cd) |
 | **5662** | **Farseer Inc** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/566256565c06faceb92123efec464b0717cab2af1aa4d8de9e438c9439b8ef09) |
+| 4391 | FCS Repeater 1 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/4391c082ed382c8a2a3d3a9439db23ef7207c43f44c01fe1b52e147fcb15747c) |
 | 826e | Fire Hill RPT FN31GH 1W |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/826edcab47502ed19a3e1fc80c97e74987d4a2a2230d00ac72c12bf020be9ca0) |
 | a6b8 | FireFly&#95;Inara |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a6b8702e076d33fa90df743c86d92e94ad005cbce30b180e130b3ec6ba2271f8) |
 | **a122** | **GBARC Park Ave FN31je** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a1221a3441fe96bb2ba086c643c1749494d2b2857fd9f1389d1609596337773e) |
@@ -64,7 +65,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 3dc9 | MidTownTest |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/3dc945ebc960e8d9b7978cf4f712a679d60e28abf6dd0c9fcef8b7e5bb525c7b) |
 | **c82b** | **Millennium Falcon** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c82b3bbe5f24d32c52b6b222d52180cac580ff22b7750e88beae83bf57ea631b) |
 | 8bad | Mother Base |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/8bade92421e62ffade9a1e684d3776aca3f73d0b0c1965426b0300e25166afeb) |
-| a87b | N1AH FN31kf II |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/a87b57533a5559b905e652dcf22d0798a07b04972275ad171f0d4f1f12973e0d) |
 | fd74 | N1AH Remote T&#45;Echo Repe |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/fd7472caefa1286ac3d5998dd5ef594dd8c0ceff5822437e2b194b062b81fda3) |
 | 2d34 | N1MRD FN31ih |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2d34b1e6eda55b51ead996ace34847889c289c55376a92114f8df23cf40a68fa) |
 | 5a46 | N1ZU &#47; 77 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/5a46519a2143e81ef6b9a539ad3a6b6035c2a5d4ec7ef061d61854aa8549e17a) |
@@ -91,6 +91,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **ce65** | **Stratford Ct&#46;** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/ce658a36550c9a7a75ced7755d8d79a766807e13fb34d8840d16d0b604aac6cb) |
 | **22f4** | **Stratford Ct&#46; Yagi 015** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/22f4cfb1b44512ee514a721ea0321a0bbf014d4cf50f516f3d5fd26bc7ec857f) |
 | b391 | T&#45;Beam 1W Repeater |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/b39115956df815f36dd40e3ac04ee0a1adad8a745e847b150b7b513d0a50263d) |
+| c089 | T114 Repeater&#45;W1JMA |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0892eb8e350926f6b8ee3106bd8f77fd926df4fb329a951f210fffd43253449) |
 | **39aa** | **Taunton Hill &#45; FN31hj** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/39aa85a2953f9ee4698ebfed0ec97c2e393c8b27d3bf1690d18a4f849fcae419) |
 | af49 | TblCntrRelay |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/af494572d914194305d8b69c22e299e9e44cafee80eee60ce29138dfc735a5cb) |
 | 858b | TC&#45;GBARC RAK4631 |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/858b39fe760aad9fc9c3e318171c5a470b316899736ce9e9233fbd4055f9377f) |
@@ -104,7 +105,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | **2aa2** | **W1ORS &#45; FN31kf &#45;2** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/2aa2b35f73d7d6beb7f94a48a4fbcab7f7f0d2dafe0b82cc6aaa010ec4861708) |
 | cf6b | W1QHFN31gk |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/cf6bcbb8f49295efc3fa67fa2db46f634ef83d0dccef6c725ae8e20560341c17) |
 | **bb6a** | **W1ZAC BH PAMC Repeater** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/bb6abd1a95d2b90a2d745c138e82450587b971f78a43037624c7cedecaf32f06) |
-| **3646** | **Westeros &#45; The Wall** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/36464d77809c88c740e2fa7592020321c278ea26c442de8ed09587706a2bbde9) |
 | **e473** | **Westeros&#45;Blackwater Bay** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/e473398406f60b7971cde1291384a77937216d80c80614b4829e1677ca934cf8) |
 | **c049** | **Westeros&#45;Castle&#45;Black** | ✅ | [Analyzer](https://analyzer.ctmesh.org/#/nodes/c0492ade1754219cf3792ed8e1f9a8792fd64dd57670987a48aebbc6bf61e9ae) |
 | 90bb | Westeros&#45;Harrenhal |  | [Analyzer](https://analyzer.ctmesh.org/#/nodes/90bb2efd5f12db890709828844e1c4ae663a6f4f3b2e5a04222a6d55296e8e70) |
