@@ -1,8 +1,8 @@
-## Fairfield County coverage 69/110 = 62.73%
+## Fairfield County coverage 70/107 = 65.42%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 69 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 70 observed
 
-According to analyzer.ctmesh.org. There are 110 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 107 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -30,6 +30,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
+| 182d | Duck Farm FN31ie |
 | 8d65 | Ernest Park &#45; FN31ie |
 | 5662 | Farseer Inc |
 | 44b1 | Fire Hill Rpt FN31gh |
@@ -65,7 +66,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | f321 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
-| 259c | W1JMA 1W Repeater |
 | 2aa2 | W1ORS &#45; FN31kf &#45;2 |
 | bb6a | W1ZAC BH PAMC Repeater |
 | 3646 | Westeros &#45; The Wall |
@@ -78,4 +78,5 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
 | 2987 | XUK RPT Ridgefield CT |
+| 259c. | Unknown |
 | 4c0c. | Unknown |
