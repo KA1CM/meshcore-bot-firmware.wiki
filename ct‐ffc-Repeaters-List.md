@@ -1,8 +1,8 @@
-## Fairfield County coverage 71/107 = 66.36%
+## Fairfield County coverage 72/104 = 69.23%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 71 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 72 observed
 
-According to analyzer.ctmesh.org. There are 107 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 104 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -64,6 +64,7 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 39aa | Taunton Hill &#45; FN31hj |
 | 71ad | The Academy |
 | 1ef7 | The Manor |
+| f0d0 | TheWatcherInTheWater |
 | f321 | Tomahawk &#45; FN31ik |
 | 38c6 | Trumbull Main St&#46; |
 | 2da6 | Trumbull Mall |
