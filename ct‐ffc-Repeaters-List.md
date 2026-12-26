@@ -1,8 +1,8 @@
-## Fairfield County coverage 72/104 = 69.23%
+## Fairfield County coverage 71/100 = 71.00%
 
-Observed forwarding ct-ffc repeaters · Last 30 days · 72 observed
+Observed forwarding ct-ffc repeaters · Last 30 days · 71 observed
 
-According to analyzer.ctmesh.org. There are 104 active repeaters in Fairfield county.
+According to analyzer.ctmesh.org. There are 100 active repeaters in Fairfield county.
 
 For full list of MeshCore repeaters in fairfield county please click here [http://tiny.cc/ffcfull](http://tiny.cc/ffcfull)
 
@@ -26,7 +26,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 8c3d | CJK RPT |
 | 20d8 | Core Values |
 | 5033 | Corebell SMA |
-| d175 | Corebell Two Tone |
 | da82 | Cromwell RAK4631 |
 | 3ef4 | Detres 2 Repeater |
 | 8375 | Detres Bridgeport CT |
@@ -79,6 +78,6 @@ Sources: [Analyzer](https://analyzer.ctmesh.org/#/home), [U.S. Census boundary](
 | 1bee | Westeros&#45;Sunspear |
 | 190c | Westeros&#45;Winterfell |
 | 39d2 | Wine01&#45;R |
+| 4d1c | XF51&#95;Rptr |
 | 2987 | XUK RPT Ridgefield CT |
 | 259c. | Unknown |
-| 4c0c. | Unknown |
